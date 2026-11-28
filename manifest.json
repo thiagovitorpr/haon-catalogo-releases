@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T21:22:28.083Z",
+  "generatedAt": "2026-11-28T12:42:31.559Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1496,6 +1496,17 @@
         "Dashboard inclui leads cadastrados e compras do CRM, com filtro por tipo de conversão.",
         "Compras antigas vinculadas entram como negócios ganhos e ficam fora do valor em negociação.",
         "A ação Marcar como perdido ganhou um botão visível no resumo comercial."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.46",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-11-28T12:42:31.559Z",
+      "title": "Detalhes no Dashboard e origem dos anúncios",
+      "notes": [
+        "Cards do Dashboard abrem modais com navegação entre indicadores, busca e acesso ao relatório completo.",
+        "Vendas mostram comprador, data, valor e origem. Cadastro de leads agrupa canal, campanha e criativo."
       ]
     }
   ]
