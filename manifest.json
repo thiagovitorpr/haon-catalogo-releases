@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T12:42:31.559Z",
+  "generatedAt": "2026-11-28T14:02:33.747Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1507,6 +1507,17 @@
       "notes": [
         "Cards do Dashboard abrem modais com navegação entre indicadores, busca e acesso ao relatório completo.",
         "Vendas mostram comprador, data, valor e origem. Cadastro de leads agrupa canal, campanha e criativo."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.47",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-11-28T14:02:33.747Z",
+      "title": "Indicadores e receita de campanhas",
+      "notes": [
+        "Chegadas de leads destaca o total informado na campanha e mostra os leads atribuídos no subtítulo e no modal.",
+        "Receita inclui compras antigas atribuídas e negócios ganhos sem duplicar vendas. O ROAS aparece logo após o valor em negociação."
       ]
     }
   ]
