@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:02:33.747Z",
+  "generatedAt": "2026-11-28T14:33:45.547Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1518,6 +1518,17 @@
       "notes": [
         "Chegadas de leads destaca o total informado na campanha e mostra os leads atribuídos no subtítulo e no modal.",
         "Receita inclui compras antigas atribuídas e negócios ganhos sem duplicar vendas. O ROAS aparece logo após o valor em negociação."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.48",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-11-28T14:33:45.547Z",
+      "title": "Resultados por canal e custos de vendas",
+      "notes": [
+        "Canais inclui as origens já usadas no CRM. Os cards de canais e campanhas mostram investimento, vendas, receita, ganho líquido e ROI.",
+        "O custo da venda pode ser informado ao registrar a compra ou atualizado no histórico do lead."
       ]
     }
   ]
