@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:33:45.547Z",
+  "generatedAt": "2026-11-29T20:44:15.267Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1529,6 +1529,17 @@
       "notes": [
         "Canais inclui as origens já usadas no CRM. Os cards de canais e campanhas mostram investimento, vendas, receita, ganho líquido e ROI.",
         "O custo da venda pode ser informado ao registrar a compra ou atualizado no histórico do lead."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.49",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-11-29T20:44:15.267Z",
+      "title": "Métricas financeiras mais leves",
+      "notes": [
+        "Remove contornos e preenchimentos permanentes dos cards de métricas.",
+        "Adiciona resposta visual no hover e cores semânticas para ganhos e perdas."
       ]
     }
   ]
