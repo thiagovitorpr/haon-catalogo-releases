@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T09:44:09.910Z",
+  "generatedAt": "2026-12-01T10:07:22.212Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1566,6 +1566,17 @@
         "Configure vídeo do YouTube como fundo do hero.",
         "A barra de controle reconhece a sessão no link provisório do Firebase.",
         "A URL do favicon muda quando o arquivo é trocado."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.52",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-01T10:07:22.212Z",
+      "title": "Ajustes no vídeo de fundo do YouTube",
+      "notes": [
+        "Ajuste a opacidade do vídeo e a cor de fundo do hero.",
+        "Oculte os controles do YouTube e impeça interação por mouse ou toque no modo de fundo."
       ]
     }
   ]
