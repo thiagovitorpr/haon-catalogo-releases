@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T10:31:34.684Z",
+  "generatedAt": "2026-12-01T11:50:00.530Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1587,6 +1587,16 @@
       "title": "Animações de entrada em links provisórios",
       "notes": [
         "Restaura efeitos de entrada de páginas importadas quando o JavaScript personalizado está bloqueado, inclusive em heros com vídeo de fundo."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.54",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-01T11:50:00.530Z",
+      "title": "Imagem de fallback do vídeo de fundo",
+      "notes": [
+        "A imagem do hero sai de cena quando o player carrega, e a opacidade do vídeo revela apenas o fundo do contêiner ou a cor configurada."
       ]
     }
   ]
