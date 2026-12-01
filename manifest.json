@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T18:46:19.221Z",
+  "generatedAt": "2026-12-01T09:44:09.910Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1553,6 +1553,19 @@
         "Cria a central de ações e follow-ups automáticos para leads sem retorno.",
         "Organiza Leads, Ações, Pipelines e Campanhas dentro do módulo CRM.",
         "Centraliza novos padrões de cards, menus, quadros e alternadores no design system."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.51",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-01T09:44:09.910Z",
+      "title": "Editor de páginas e melhorias no preview",
+      "notes": [
+        "Converta cabeçalhos e rodapés em componentes de tema.",
+        "Configure vídeo do YouTube como fundo do hero.",
+        "A barra de controle reconhece a sessão no link provisório do Firebase.",
+        "A URL do favicon muda quando o arquivo é trocado."
       ]
     }
   ]
