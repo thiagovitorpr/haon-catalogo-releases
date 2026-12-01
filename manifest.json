@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T11:50:00.530Z",
+  "generatedAt": "2026-12-01T15:54:05.237Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1597,6 +1597,19 @@
       "title": "Imagem de fallback do vídeo de fundo",
       "notes": [
         "A imagem do hero sai de cena quando o player carrega, e a opacidade do vídeo revela apenas o fundo do contêiner ou a cor configurada."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.55",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-01T15:54:05.237Z",
+      "title": "CRM: gestão de negociações e acompanhamento de leads",
+      "notes": [
+        "Cards do Pipeline ajustados às colunas, com destaque para o lead e o valor e edição em modal.",
+        "Busca de leads por fila e resumo com campanha de origem e histórico de contatos na Central de Ações.",
+        "Criação de negociação ao registrar follow-up e gestão de pausa e retomada do acompanhamento.",
+        "Ação de desqualificar leads no perfil, com retirada das filas ativas da Central."
       ]
     }
   ]
