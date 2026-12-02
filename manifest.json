@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T15:54:05.237Z",
+  "generatedAt": "2026-12-02T16:18:13.063Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1610,6 +1610,18 @@
         "Busca de leads por fila e resumo com campanha de origem e histórico de contatos na Central de Ações.",
         "Criação de negociação ao registrar follow-up e gestão de pausa e retomada do acompanhamento.",
         "Ação de desqualificar leads no perfil, com retirada das filas ativas da Central."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.56",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-02T16:18:13.063Z",
+      "title": "Editor ao vivo do Link da Bio",
+      "notes": [
+        "Editores dedicados para Botões, Imagens e Chat, com personalização pela prévia e reordenação por arraste.",
+        "Busca, filtros e ordenação na listagem, com acompanhamento das etapas de chat nas métricas.",
+        "Compatibilidade com links de Botões existentes, seus endereços e métricas."
       ]
     }
   ]
