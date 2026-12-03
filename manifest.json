@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T20:13:46.474Z",
+  "generatedAt": "2026-12-03T11:41:54.513Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1633,6 +1633,18 @@
       "notes": [
         "Verificação por tag HTML do Google Search Console e abas Google, Meta e Privacidade.",
         "Correção da barra administrativa na página inicial."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.58",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-03T11:41:54.513Z",
+      "title": "Link da Bio: criação, compartilhamento e ajustes no chat",
+      "notes": [
+        "Novo Link da Bio pede o nome ao escolher o tipo. O editor copia o endereço publicado e gera o slug pelo título.",
+        "Fotos e fundos do Link da Bio usam a pasta de upload autorizada para Ferramentas.",
+        "Rodapé do chat centraliza o crédito da Plataforma Haon e o acesso às preferências de cookies."
       ]
     }
   ]
