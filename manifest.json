@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:41:54.513Z",
+  "generatedAt": "2026-12-03T11:45:29.704Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1645,6 +1645,16 @@
         "Novo Link da Bio pede o nome ao escolher o tipo. O editor copia o endereço publicado e gera o slug pelo título.",
         "Fotos e fundos do Link da Bio usam a pasta de upload autorizada para Ferramentas.",
         "Rodapé do chat centraliza o crédito da Plataforma Haon e o acesso às preferências de cookies."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.59",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-03T11:45:29.704Z",
+      "title": "Chatbots: importar JSON em fluxos publicados",
+      "notes": [
+        "O Canvas aceita um novo JSON para chatbots já publicados. O fluxo pode ser testado no editor e entra em vigor ao publicar as alterações."
       ]
     }
   ]
