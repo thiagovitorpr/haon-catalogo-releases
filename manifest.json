@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T12:30:29.388Z",
+  "generatedAt": "2026-12-05T16:31:12.728Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1666,6 +1666,20 @@
       "notes": [
         "As etapas de finalização podem exibir um botão com texto e endereço próprios, como um link para WhatsApp.",
         "A documentação do chatbot para IA descreve o campo endButton no JSON."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.61",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-05T16:31:12.728Z",
+      "title": "CRM, painel e desempenho",
+      "notes": [
+        "Central de Ações com cards, abas e filtros. Funis e ficha do lead com ajustes de navegação e visual.",
+        "Resumo do lead com WhatsApp e custo estimado salvo na criação e na edição de negociações.",
+        "Cabeçalhos compactos e filtros avançados em modais no Dashboard e em outras telas do painel.",
+        "Limites de leitura do Firestore em relatórios e regra de desenvolvimento para controle de consumo.",
+        "Melhorias no editor, formulários, rastreamento e integrações."
       ]
     }
   ]
