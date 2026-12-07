@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T17:17:41.821Z",
+  "generatedAt": "2026-12-07T17:43:42.426Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1749,6 +1749,16 @@
         "Edite as artes de desktop e celular separadamente pela miniatura do slide. O banner da John Car Service exibe a arte móvel completa no modo Somente imagem.",
         "A faixa de logos da John Car Service mantém a velocidade ao adicionar marcas e permite ajustar o ritmo pelo painel Movimento.",
         "Carrosséis com um único slide ocultam automaticamente setas e paginação."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.68",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-07T17:43:42.426Z",
+      "title": "Banner mobile sem faixas",
+      "notes": [
+        "A moldura do banner mobile de imagem única acompanha a proporção da arte e elimina as faixas acima e abaixo da imagem."
       ]
     }
   ]
