@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:01:28.499Z",
+  "generatedAt": "2026-12-07T15:25:29.995Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1714,6 +1714,18 @@
       "notes": [
         "Envie até 100 imagens por lote para carrosséis de logos e edite a imagem e o texto de cada marca no painel lateral.",
         "Arquivos enviados com sucesso são preservados quando parte do lote falha."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.65",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-07T15:25:29.995Z",
+      "title": "Correções no editor de carrosséis",
+      "notes": [
+        "Converta a faixa original de marcas em um carrossel editável com imagem, texto e envio em lote.",
+        "Imagens de banners voltam a respeitar as dimensões do slide no desktop e no celular.",
+        "O painel separa Slides com miniaturas, Layout, Movimento e Controles em abas."
       ]
     }
   ]
