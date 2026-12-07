@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T17:43:42.426Z",
+  "generatedAt": "2026-12-07T18:12:09.874Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1759,6 +1759,17 @@
       "title": "Banner mobile sem faixas",
       "notes": [
         "A moldura do banner mobile de imagem única acompanha a proporção da arte e elimina as faixas acima e abaixo da imagem."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.69",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-07T18:12:09.874Z",
+      "title": "Otimização de banner para PageSpeed",
+      "notes": [
+        "Use Mais ações → Otimizar banner para PageSpeed no Editor de Páginas para reservar espaço para as artes de desktop e celular e priorizar o banner. A ação altera o rascunho até a publicação da página.",
+        "A Engine preserva a prioridade e as dimensões na publicação. O editor grava as dimensões nas trocas quando a mídia oferece esses dados."
       ]
     }
   ]
