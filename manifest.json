@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T16:31:12.728Z",
+  "generatedAt": "2026-12-07T11:08:48.932Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1680,6 +1680,18 @@
         "Cabeçalhos compactos e filtros avançados em modais no Dashboard e em outras telas do painel.",
         "Limites de leitura do Firestore em relatórios e regra de desenvolvimento para controle de consumo.",
         "Melhorias no editor, formulários, rastreamento e integrações."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.62",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-07T11:08:48.932Z",
+      "title": "Ações comerciais e automações visuais do CRM",
+      "notes": [
+        "Crie ações de reativação com público filtrado, fila de contatos e resultados atribuídos às negociações da ação.",
+        "Configure automações por coluna no canvas visual e importe funis preparados com IA.",
+        "Preserve a origem e a campanha selecionadas no cadastro de leads."
       ]
     }
   ]
