@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T18:12:09.874Z",
+  "generatedAt": "2026-12-07T18:34:18.162Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1770,6 +1770,18 @@
       "notes": [
         "Use Mais ações → Otimizar banner para PageSpeed no Editor de Páginas para reservar espaço para as artes de desktop e celular e priorizar o banner. A ação altera o rascunho até a publicação da página.",
         "A Engine preserva a prioridade e as dimensões na publicação. O editor grava as dimensões nas trocas quando a mídia oferece esses dados."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.70",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-07T18:34:18.162Z",
+      "title": "Recorrências no CRM",
+      "notes": [
+        "Cadastre mensalidades fixas, fechamentos mensais e parcelamentos com entrada ou valores diferentes. Um lead pode ter vários acordos em paralelo.",
+        "Acompanhe os lembretes de fechamento, envio de NF e liquidação dentro do CRM, registre recebimentos e consulte atrasos.",
+        "Anexe o contrato em PDF e programe a inativação do acordo preservando o histórico."
       ]
     }
   ]
