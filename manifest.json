@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T16:33:25.545Z",
+  "generatedAt": "2026-12-09T14:42:20.445Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1794,6 +1794,18 @@
         "Abra a lista em Todos os acordos. Cadastre e gerencie cada recorrência em uma página própria.",
         "Vincule clientes e configure cobranças diárias, semanais, mensais ou em vários dias do mês.",
         "Acompanhe o valor do contrato, parcelas pagas, saldo e próximos vencimentos. Registre pagamentos anteriores e consulte o histórico."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.72",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-09T14:42:20.445Z",
+      "title": "Filtros e períodos no Dashboard",
+      "notes": [
+        "Veja, edite e remova os filtros ativos diretamente entre as abas e os indicadores.",
+        "Avance ou volte um intervalo de mesma duração com as setas dos dois lados do seletor de período.",
+        "Ao selecionar um único dia, o seletor mostra a data uma vez. O filtro por horário é opcional."
       ]
     }
   ]
