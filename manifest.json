@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T14:19:11.587Z",
+  "generatedAt": "2026-12-10T21:41:32.265Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1817,6 +1817,17 @@
       "notes": [
         "Períodos encerrados usam cache de sessão por até 24 horas, e períodos recentes mantêm atualização em dois minutos.",
         "A aba Eventos consulta o catálogo da página selecionada antes de montar a lista."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.74",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-10T21:41:32.265Z",
+      "title": "Desempenho de campanhas na Dashboard",
+      "notes": [
+        "Novo card com ranking de campanhas, leads únicos e taxa de conversão.",
+        "Modal com campanhas, criativos e produtos ou serviços atribuídos, usando os dados já carregados pela Dashboard."
       ]
     }
   ]
