@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T21:43:56.413Z",
+  "generatedAt": "2026-12-15T10:48:40.659Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1876,6 +1876,17 @@
         "Follow-up retroativo, exclusão de agendamentos e calendário com carga semanal.",
         "Abertura automática da negociação, agendamento pelo card e quadro responsivo.",
         "Para a contagem no calendário, publique o índice de atividades do Firestore incluído na versão."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.79",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-15T10:48:40.659Z",
+      "title": "Visão geral e origens do lead",
+      "notes": [
+        "Resumos do lead, negociações e histórico na mesma ficha.",
+        "Reativações a partir da origem, duplicação de campanha e criativo e ajustes visuais nos seletores."
       ]
     }
   ]
