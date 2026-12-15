@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T10:48:40.659Z",
+  "generatedAt": "2026-12-15T11:38:22.852Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1887,6 +1887,17 @@
       "notes": [
         "Resumos do lead, negociações e histórico na mesma ficha.",
         "Reativações a partir da origem, duplicação de campanha e criativo e ajustes visuais nos seletores."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.80",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-15T11:38:22.852Z",
+      "title": "Ações da ficha do lead",
+      "notes": [
+        "Botões padronizados no histórico, na agenda e nas negociações.",
+        "Painel de negociações compacto com seleção de etapa e destaque para a etapa atual."
       ]
     }
   ]
