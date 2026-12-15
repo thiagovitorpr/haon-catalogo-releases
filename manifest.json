@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T13:33:45.729Z",
+  "generatedAt": "2026-12-15T19:00:24.168Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1909,6 +1909,17 @@
       "notes": [
         "Abra um atendimento por lead e encerre com data, hora e resumo editável no histórico.",
         "A etapa da negociação é atualizada na ficha assim que o CRM confirma a alteração."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.82",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-15T19:00:24.168Z",
+      "title": "Follow-ups sem duplicidade e melhorias no CRM",
+      "notes": [
+        "Limita a um follow-up pendente por negociação por dia.",
+        "Atualiza os cards de Funis e o histórico de leads e negociações. A atualização requer sincronizar regras e índices do Firestore."
       ]
     }
   ]
