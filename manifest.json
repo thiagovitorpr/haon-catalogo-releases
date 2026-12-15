@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T11:38:22.852Z",
+  "generatedAt": "2026-12-15T13:33:45.729Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1898,6 +1898,17 @@
       "notes": [
         "Botões padronizados no histórico, na agenda e nas negociações.",
         "Painel de negociações compacto com seleção de etapa e destaque para a etapa atual."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.81",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-15T13:33:45.729Z",
+      "title": "Atendimentos na ficha do lead",
+      "notes": [
+        "Abra um atendimento por lead e encerre com data, hora e resumo editável no histórico.",
+        "A etapa da negociação é atualizada na ficha assim que o CRM confirma a alteração."
       ]
     }
   ]
