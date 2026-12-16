@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T19:00:24.168Z",
+  "generatedAt": "2026-12-16T11:27:00.212Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1920,6 +1920,18 @@
       "notes": [
         "Limita a um follow-up pendente por negociação por dia.",
         "Atualiza os cards de Funis e o histórico de leads e negociações. A atualização requer sincronizar regras e índices do Firestore."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.83",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-16T11:27:00.212Z",
+      "title": "Funis e agenda de follow-ups",
+      "notes": [
+        "Agenda mensal com reagendamento por arraste e cores de etapas configuráveis no tema.",
+        "Topo compacto, cadastro de lead no funil, histórico com desfazer, análise de perdas e exportação.",
+        "O histórico do funil usa um novo índice no Firestore, incluído no repositório."
       ]
     }
   ]
