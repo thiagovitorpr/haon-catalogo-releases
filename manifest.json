@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T11:27:00.212Z",
+  "generatedAt": "2026-12-16T11:49:51.814Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1932,6 +1932,16 @@
         "Agenda mensal com reagendamento por arraste e cores de etapas configuráveis no tema.",
         "Topo compacto, cadastro de lead no funil, histórico com desfazer, análise de perdas e exportação.",
         "O histórico do funil usa um novo índice no Firestore, incluído no repositório."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.84",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-16T11:49:51.814Z",
+      "title": "Paginação por etapa nos Funis",
+      "notes": [
+        "Cada coluna pagina suas próprias negociações, com até 15 cards por página."
       ]
     }
   ]
