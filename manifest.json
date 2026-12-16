@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T11:49:51.814Z",
+  "generatedAt": "2026-12-16T17:31:40.197Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1942,6 +1942,18 @@
       "title": "Paginação por etapa nos Funis",
       "notes": [
         "Cada coluna pagina suas próprias negociações, com até 15 cards por página."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.85",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-16T17:31:40.197Z",
+      "title": "Funis e Central de ações",
+      "notes": [
+        "Resumo e edição de negociações mais claros, filtros de atraso e conclusão de follow-ups pelo quadro.",
+        "Agenda mais rápida e fila de negociações abertas sem atividade agendada.",
+        "Inclui dois novos índices do Firestore para publicação na instalação."
       ]
     }
   ]
