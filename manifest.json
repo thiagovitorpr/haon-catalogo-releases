@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:31:40.197Z",
+  "generatedAt": "2026-12-17T14:39:41.293Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1954,6 +1954,18 @@
         "Resumo e edição de negociações mais claros, filtros de atraso e conclusão de follow-ups pelo quadro.",
         "Agenda mais rápida e fila de negociações abertas sem atividade agendada.",
         "Inclui dois novos índices do Firestore para publicação na instalação."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.86",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-17T14:39:41.293Z",
+      "title": "Dashboard e metas do CRM",
+      "notes": [
+        "Dashboard com conversão, gargalos e vendas por produto ou serviço.",
+        "Metas mensais com simulador de vendas e leads necessários.",
+        "Vínculo de produtos em negociações e vendas sem classificação. Filtros de follow-up no quadro."
       ]
     }
   ]
