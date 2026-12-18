@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T14:39:41.293Z",
+  "generatedAt": "2026-12-18T16:08:15.949Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1966,6 +1966,17 @@
         "Dashboard com conversão, gargalos e vendas por produto ou serviço.",
         "Metas mensais com simulador de vendas e leads necessários.",
         "Vínculo de produtos em negociações e vendas sem classificação. Filtros de follow-up no quadro."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.87",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-18T16:08:15.949Z",
+      "title": "Formatação e imagens no histórico do lead",
+      "notes": [
+        "Preserva quebras de linha, parágrafos e listas nas anotações e no histórico de negociações.",
+        "Permite anexar e abrir imagens privadas nos registros do histórico do lead."
       ]
     }
   ]
