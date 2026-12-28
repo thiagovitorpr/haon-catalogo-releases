@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T12:02:35.189Z",
+  "generatedAt": "2026-12-28T12:27:11.800Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1989,6 +1989,17 @@
         "Adiciona o WhatsApp à Central de ações e padroniza os botões de contato.",
         "Restringe ao servidor o acesso às credenciais de Marketing.",
         "Aplique também as regras do Firestore revisadas no projeto da instalação."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.89",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-28T12:27:11.800Z",
+      "title": "Perda e reabertura de negociações",
+      "notes": [
+        "Marca negociações como perdidas na Central de ações, inclusive após registrar contato sem resposta.",
+        "Permite reabrir uma negociação perdida na ficha do lead, preservando o histórico."
       ]
     }
   ]
