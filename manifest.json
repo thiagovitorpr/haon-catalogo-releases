@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:08:15.949Z",
+  "generatedAt": "2026-12-28T12:02:35.189Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -1977,6 +1977,18 @@
       "notes": [
         "Preserva quebras de linha, parágrafos e listas nas anotações e no histórico de negociações.",
         "Permite anexar e abrir imagens privadas nos registros do histórico do lead."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.88",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-28T12:02:35.189Z",
+      "title": "WhatsApp na Central de ações e proteção de integrações",
+      "notes": [
+        "Adiciona o WhatsApp à Central de ações e padroniza os botões de contato.",
+        "Restringe ao servidor o acesso às credenciais de Marketing.",
+        "Aplique também as regras do Firestore revisadas no projeto da instalação."
       ]
     }
   ]
