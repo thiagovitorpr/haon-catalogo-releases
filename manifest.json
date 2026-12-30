@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:18:09.772Z",
+  "generatedAt": "2026-12-30T10:22:33.113Z",
   "releases": [
     {
       "version": "1.0.0",
@@ -2010,6 +2010,18 @@
       "title": "Copiar respostas para WhatsApp",
       "notes": [
         "Copia respostas completas e parciais com título, campos em negrito e origem legível."
+      ]
+    },
+    {
+      "version": "1.9.0-beta.91",
+      "channel": "beta",
+      "enabled": true,
+      "publishedAt": "2026-12-30T10:22:33.113Z",
+      "title": "Acesso administrativo e conectores CRM",
+      "notes": [
+        "Criação e recuperação de senha com verificação da sessão administrativa.",
+        "Conectores CRM com chaves revogáveis e indicadores mensais limitados.",
+        "Navegação do site e proteção de conteúdo público revisadas."
       ]
     }
   ]
